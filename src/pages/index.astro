@@ -1,7 +1,8 @@
 ---
-// 小李子生煎资料包 · 销售页
-// 说明：以下「百度网盘链接 / 提取码 / 联系方式」均为占位符，
-// 上线前请替换为真实信息（搜索 NETDISK / CONTACT 快速定位）。
+// 小李子生煎包资料包 · 销售页
+// 内容已按百度网盘真实目录核对：3 个文件夹、22 个文件
+// （配方教程文档 + 材料工具图册 + 10 段实操视频 + 10 张配方材料截图）
+// 说明：「百度网盘链接 / 提取码 / 联系方式」为占位符，上线前替换（搜索 TODO 定位）。
 import '../styles/global.css';
 
 const NETDISK_URL = 'https://pan.baidu.com/s/XXXXXXXX'; // TODO: 替换为真实网盘链接
@@ -16,11 +17,11 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>小李子生煎资料包 699 份全套 · 88 元/份 | 生煎开店必备资料</title>
-  <meta name="description" content="小李子生煎全套资料 699 份，涵盖配方工艺、经营管理、选址装修、营销推广、培训教程等，88 元/份，一次购买永久使用。百度网盘秒发，开店创业必备资料包。" />
-  <meta name="keywords" content="小李子生煎,生煎资料,生煎配方,生煎开店,生煎技术,小吃配方,餐饮资料,加盟资料" />
-  <meta property="og:title" content="小李子生煎资料包 699 份全套 · 88 元/份" />
-  <meta property="og:description" content="生煎配方工艺、经营管理、选址装修、营销推广、培训教程全套资料，88 元/份，百度网盘秒发。" />
+  <title>小李子生煎包全套资料 · 教程文档+材料图册+10段实操视频 · 88 元/份</title>
+  <meta name="description" content="小李子生煎包全套资料：生煎包文字版教程、材料工具图册、配方材料实拍截图、10 段实操教学视频，88 元/份，百度网盘秒发，学完就能上手。" />
+  <meta name="keywords" content="小李子生煎,生煎资料,生煎配方,生煎教程,生煎视频,生煎开店,小吃配方,餐饮资料" />
+  <meta property="og:title" content="小李子生煎包全套资料 · 88 元/份" />
+  <meta property="og:description" content="文字版教程 + 材料工具图册 + 配方材料截图 + 10 段实操教学视频，88 元/份，百度网盘秒发。" />
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥟</text></svg>" />
 </head>
@@ -47,18 +48,18 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
   <section class="hero">
     <div class="container">
       <div>
-        <span class="hero-badge">🔥 生煎创业刚需资料 · 持续更新</span>
-        <h1>小李子生煎<br /><span class="hl">699 份全套资料</span></h1>
+        <span class="hero-badge">🔥 生煎开店刚需资料 · 文档+视频全套</span>
+        <h1>小李子生煎包<br /><span class="hl">全套学习资料</span></h1>
         <p class="hero-lead">
-          一份资料包，覆盖生煎配方工艺到门店经营的全流程。
-          从和面打馅、现包现煎的硬核技术，到选址、装修、定价、营销的开店打法，
-          699 份资料一次打包，88 元/份，开店少走弯路。
+          文字版教程讲透配方与步骤，材料工具图册帮你一次采购齐，
+          配方材料的实拍截图还原真实出品，再配 10 段手机实拍教学视频，
+          从和面打馅到现包现煎出锅装盘，跟着视频一步步学，88 元/份。
         </p>
         <div class="hero-meta">
-          <span class="chip">📦 <b>699 份</b> 资料打包</span>
-          <span class="chip">💰 <b>88 元</b>/份</span>
+          <span class="chip">📄 <b>2 份</b> 教程文档</span>
+          <span class="chip">🖼️ <b>10 张</b> 配方材料截图</span>
+          <span class="chip">🎬 <b>10 段</b> 实操视频</span>
           <span class="chip">⚡ 百度网盘<b> 秒发</b></span>
-          <span class="chip">🔄 一次购买<b> 永久有效</b></span>
         </div>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#buy">立即购买 88 元/份</a>
@@ -72,11 +73,11 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
         <div class="price-amount">
           <span class="sym">¥</span><span class="num">88</span><span class="unit">/ 份</span>
         </div>
-        <p class="price-note">含 699 份全套资料 · 网盘链接即时交付</p>
+        <p class="price-note">教程文档 + 材料图册 + 截图 + 10 段视频 · 网盘即时交付</p>
         <a class="btn btn-primary" href="#buy">立即抢购</a>
         <div class="price-mini">
           <span>已售出 <b><%= SOLD_COUNT %></b> 份</span>
-          <span>平均每天 <b>10+</b> 份被领走</span>
+          <span>文档视频<b> 一次打包</b></span>
         </div>
       </aside>
     </div>
@@ -88,36 +89,26 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
       <div class="section-head">
         <h2 class="section-title">产品介绍<small>WHAT YOU GET</small></h2>
       </div>
-      <div class="grid grid-3">
+      <div class="grid grid-2">
         <article class="card">
-          <h3><span class="ico">🍳</span>配方与工艺</h3>
-          <p>经典生煎配方、皮冻熬制、打馅手法、现包现煎的火候与时间控制，图文步骤拆解，照着做就能出锅。</p>
-          <span class="count">约 180 份</span>
+          <h3><span class="ico">📖</span>生煎包文字版教程</h3>
+          <p>完整配方与制作步骤文档：和面、调馅、包制、煎制火候与出锅时机，图文对照，照着做就能出一锅合格生煎。</p>
+          <span class="count">配方文档 · DOCX</span>
         </article>
         <article class="card">
-          <h3><span class="ico">🏪</span>开店全流程</h3>
-          <p>选址评估、证照办理、菜单定价、设备清单、装修动线与厨房布局，从 0 到开业的一站式参考。</p>
-          <span class="count">约 160 份</span>
+          <h3><span class="ico">🧾</span>材料工具图册</h3>
+          <p>材料清单与工具图片文档（3.8MB 高清图册）：开店前照单采购，面粉、猪肉、皮冻、工具设备一项不漏。</p>
+          <span class="count">材料图册 · DOCX</span>
         </article>
         <article class="card">
-          <h3><span class="ico">📈</span>经营与管理</h3>
-          <p>成本核算、人效排班、损耗控制、食安台账、供应商谈判，帮你把账算明白、把店管顺。</p>
-          <span class="count">约 140 份</span>
+          <h3><span class="ico">💬</span>配方材料实拍截图</h3>
+          <p>配方与材料的真实聊天记录截图（共 10 张），真实出品长什么样、用什么料，一目了然，可作对照参考。</p>
+          <span class="count">实拍截图 × 10</span>
         </article>
         <article class="card">
-          <h3><span class="ico">📣</span>营销与获客</h3>
-          <p>开业活动方案、外卖平台运营、社群裂变、短视频拍剪模板、本地生活团购玩法，小预算也能引流。</p>
-          <span class="count">约 120 份</span>
-        </article>
-        <article class="card">
-          <h3><span class="ico">🎓</span>培训与教程</h3>
-          <p>员工培训手册、出品标准 SOP、新人带教课件、常见客诉应对话术，让出品和口碑稳定可复制。</p>
-          <span class="count">约 100 份</span>
-        </article>
-        <article class="card">
-          <h3><span class="ico">📋</span>模板与表格</h3>
-          <p>采购单、排班表、盘点表、日报周报模板……拿来即用的表格，省下你自己造轮子的时间。</p>
-          <span class="count">约 99 份</span>
+          <h3><span class="ico">🎬</span>实操教学视频</h3>
+          <p>10 段手机实拍教学视频（共约 100MB）：从打馅、包制到淋油煎制、撒芝麻出锅的全过程演示，反复看不腻。</p>
+          <span class="count">教学视频 × 10 · MP4</span>
         </article>
       </div>
     </div>
@@ -132,52 +123,32 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
 
       <div class="dir-preview">
         <div class="head">
-          <h3>📁 资料包目录（节选）</h3>
-          <span>共 699 份 · 以下为部分目录示例，实际以交付网盘为准</span>
+          <h3>📁 资料包目录（网盘真实结构）</h3>
+          <span>共 3 个文件夹 · 22 个文件 · 购买后整包交付</span>
         </div>
         <ul>
           <li>
-            <span class="fname"><span class="dot">01</span>经典生煎配方（鲜肉/虾仁/荠菜三款）</span>
-            <span class="fmeta">配方文档 · PDF</span>
+            <span class="fname"><span class="dot">配方/</span>生煎包文字版教程.docx</span>
+            <span class="fmeta">配方文档 · 16KB</span>
           </li>
           <li>
-            <span class="fname"><span class="dot">02</span>皮冻熬制与打馅手法分步图解</span>
-            <span class="fmeta">图文教程</span>
+            <span class="fname"><span class="dot">配方/</span>配方实拍截图 ×3</span>
+            <span class="fmeta">微信截图 · JPG/PNG</span>
           </li>
           <li>
-            <span class="fname"><span class="dot">03</span>现包现煎火候时间表（平底锅/电煎炉）</span>
-            <span class="fmeta">操作SOP</span>
+            <span class="fname"><span class="dot">材料/</span>材料工具图片.docx</span>
+            <span class="fmeta">材料图册 · 3.8MB</span>
           </li>
           <li>
-            <span class="fname"><span class="dot">04</span>生煎店选址评估打分表</span>
-            <span class="fmeta">工具表格</span>
+            <span class="fname"><span class="dot">材料/</span>材料实拍截图 ×7</span>
+            <span class="fmeta">微信截图 · JPG</span>
           </li>
           <li>
-            <span class="fname"><span class="dot">05</span>证照办理流程清单（营业执照/食品经营许可）</span>
-            <span class="fmeta">流程文档</span>
-          </li>
-          <li>
-            <span class="fname"><span class="dot">06</span>菜单定价与毛利测算模型</span>
-            <span class="fmeta">Excel 模板</span>
-          </li>
-          <li>
-            <span class="fname"><span class="dot">07</span>开业活动方案（3 套即用模板）</span>
-            <span class="fmeta">方案文档</span>
-          </li>
-          <li>
-            <span class="fname"><span class="dot">08</span>外卖平台运营与差评应对话术</span>
-            <span class="fmeta">运营手册</span>
-          </li>
-          <li>
-            <span class="fname"><span class="dot">09</span>后厨食安台账与日常检查表</span>
-            <span class="fmeta">合规表格</span>
-          </li>
-          <li>
-            <span class="fname"><span class="dot">10</span>员工培训课件与出品标准 SOP</span>
-            <span class="fmeta">培训资料</span>
+            <span class="fname"><span class="dot">视频/</span>实操教学视频 ×10</span>
+            <span class="fmeta">MP4 · 共约 100MB</span>
           </li>
         </ul>
-        <p class="dir-more">…… 完整 699 份目录，购买后随网盘链接一并交付 📦</p>
+        <p class="dir-more">…… 完整文件清单随网盘链接一并交付，文件名以网盘实际为准 📦</p>
       </div>
     </div>
   </section>
@@ -194,9 +165,9 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
           <h2>三步拿到全套资料</h2>
           <p class="sub">下单后联系客服，秒发百度网盘链接与提取码，即买即用。</p>
           <ol class="buy-steps">
-            <li>添加客服微信（或拨打电话），说明购买「小李子生煎资料包」</li>
+            <li>添加客服微信（或拨打电话），说明购买「小李子生煎包资料包」</li>
             <li>转账 <b>88 元/份</b>，付款后截图发给客服核对</li>
-            <li>客服秒发网盘链接 + 提取码，保存到自己的网盘即可下载</li>
+            <li>客服秒发网盘链接 + 提取码，保存到自己网盘即可下载全部文件</li>
           </ol>
           <p style="margin-top:16px;font-size:13.5px;color:var(--ink-soft);">
             💡 支持多份购买；如需发票或对公转账，请联系客服另议。
@@ -241,7 +212,7 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
         <div class="trust-item">
           <div class="t-ico">🤝</div>
           <h4>一对一答疑</h4>
-          <p>开店过程中遇到问题，客服在线解答</p>
+          <p>学做生煎遇到问题，客服在线解答</p>
         </div>
       </div>
     </div>
@@ -255,24 +226,24 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
       </div>
       <div class="faq-list">
         <div class="faq-item">
-          <p class="q">资料适合零基础新手吗？</p>
-          <p class="a">适合。配方与工艺部分均为分步图解，配合 SOP 表格，从和面到出锅照着做即可，无需餐饮从业经验。</p>
+          <p class="q">适合零基础新手吗？</p>
+          <p class="a">适合。文字版教程分步讲解配方与做法，配合 10 段实操视频演示，从和面到出锅照着做即可，无需餐饮从业经验。</p>
         </div>
         <div class="faq-item">
           <p class="q">付款后多久能拿到资料？</p>
           <p class="a">正常情况下付款核对后即时发送网盘链接与提取码；如遇客服忙碌，最迟当天交付。</p>
         </div>
         <div class="faq-item">
+          <p class="q">视频文件很大，下载麻烦吗？</p>
+          <p class="a">10 段视频合计约 100MB，建议保存到自己网盘后边 WiFi 边下载；文档与截图体量很小，可随时查看。</p>
+        </div>
+        <div class="faq-item">
           <p class="q">可以买多份吗？有没有优惠？</p>
           <p class="a">可以，按份数下单即可；多份购买请联系客服，可享相应优惠。</p>
         </div>
         <div class="faq-item">
-          <p class="q">资料会持续更新吗？</p>
-          <p class="a">会。购买后可获得后续更新提醒，新资料会同步到网盘分享中。</p>
-        </div>
-        <div class="faq-item">
           <p class="q">这份资料和加盟是什么关系？</p>
-          <p class="a">本资料包为技术与经营资料整理资料，不包含任何加盟授权；使用相关品牌信息请自行核实合规性。</p>
+          <p class="a">本资料包为学习资料整理，不包含任何加盟授权；使用相关品牌信息请自行核实合规性。</p>
         </div>
       </div>
     </div>
@@ -284,7 +255,7 @@ const SOLD_COUNT = 0; // TODO: 已售份数，达到一定数量后改为真实�
       <div class="footer-grid">
         <div>
           <h5>🥟 小李子生煎 · 资料包</h5>
-          <p>生煎配方工艺、开店经营、营销获客全套资料整理，一次购买永久使用。</p>
+          <p>生煎包教程文档、材料工具图册、配方材料截图与实操教学视频，88 元/份，一次购买永久使用。</p>
         </div>
         <div>
           <h5>快速导航</h5>
