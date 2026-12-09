@@ -1,0 +1,68 @@
+---
+import '../../styles/global.css';
+import { getCollection, getEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return articles.map((a) => ({
+    params: { slug: a.slug },
+    props: { article: a },
+  }));
+}
+
+const { article } = Astro.props;
+const { Content } = await article.render();
+// GitHub Pages 子路径，须与 astro.config.mjs 的 base 保持一致
+const base = '/shengjian';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{article.data.title} | 生煎学习文章</title>
+  <meta name="description" content={article.data.desc ?? article.data.title} />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥟</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href={base}><span class="logo">🥟</span><span>生煎 · 资料包</span></a>
+      <nav class="nav-links">
+        <a href={`${base}/articles`}>文章</a>
+        <a class="btn-buy-nav" href={`${base}/#buy`}>立即购买</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="art-detail">
+    <div class="container">
+      <p class="art-back"><a href={`${base}/articles`}>← 文章列表</a></p>
+      <div class="art-top">
+        <span class="art-tag">{(article.data.tag ?? '笔记')}</span>
+        <time class="art-date">{article.data.date}</time>
+      </div>
+      <h1>{article.data.title}</h1>
+      <div class="art-body md">
+        <Content />
+      </div>
+      <p class="dir-more" style="margin-top:30px;">
+        📦 想获取完整资料包（教程文档 + 材料图册 + 实操视频）？
+        <a href={`${base}/#buy`} style="font-weight:700;">前往购买 →</a>
+      </p>
+    </div>
+  </article>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border:none;padding-top:0;">
+        <span>© 2026 生煎资料包 · 仅供学习交流使用</span>
+        <span><a href={base}>返回首页</a></span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

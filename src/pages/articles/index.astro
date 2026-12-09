@@ -1,0 +1,78 @@
+---
+import '../../styles/global.css';
+import { getCollection } from 'astro:content';
+
+const articles = (await getCollection('articles'))
+  .sort((a, b) => {
+    // 置顶优先，再按日期倒序
+    if (a.data.pinned && !b.data.pinned) return -1;
+    if (!a.data.pinned && b.data.pinned) return 1;
+    return b.data.date.localeCompare(a.data.date);
+  });
+// GitHub Pages 子路径，须与 astro.config.mjs 的 base 保持一致
+const base = '/shengjian';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>生煎学习文章 · 配方工艺 / 开店经验</title>
+  <meta name="description" content="生煎学习文章：皮冻熬制、选址指标、煎制火候等配方工艺与开店经验笔记，持续更新。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥟</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href={base}><span class="logo">🥟</span><span>生煎 · 资料包</span></a>
+      <nav class="nav-links">
+        <a href={`${base}/#intro`}>产品介绍</a>
+        <a href={`${base}/#catalog`}>资料目录</a>
+        <a href={base}>文章</a>
+        <a class="btn-buy-nav" href={`${base}/#buy`}>立即购买</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">学习文章<small>ARTICLES · 持续更新</small></h2>
+      </div>
+
+      <div class="art-list">
+        {
+          articles.map((a) => (
+            <article class="card art-card">
+              <div class="art-top">
+                <span class="art-tag">{(a.data.tag ?? '笔记')}</span>
+                <time class="art-date">{a.data.date}</time>
+              </div>
+              <h3><a href={`${base}/articles/${a.slug}/`}>{a.data.title}</a></h3>
+              <p>{a.data.desc ?? ''}</p>
+              <a class="art-more" href={`${base}/articles/${a.slug}/`}>阅读全文 →</a>
+            </article>
+          ))
+        }
+      </div>
+
+      <p class="dir-more" style="margin-top:26px;">
+        📝 更多文章持续更新中，购买资料包可获取完整学习笔记 →
+        <a href={`${base}/#buy`} style="font-weight:700;">去购买</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border:none;padding-top:0;">
+        <span>© 2026 生煎资料包 · 仅供学习交流使用</span>
+        <span><a href={base}>返回首页</a> · <a href={`${base}/#buy`}>购买资料包</a></span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
